@@ -27,17 +27,22 @@ class HomeScreen extends StatelessWidget {
                   Row(
                     children: [
                       Container(
-                        padding: const EdgeInsets.all(10),
+                        padding: const EdgeInsets.all(0),
 
                         decoration: BoxDecoration(
-                          color: AppColors.white,
+                          color: Colors.transparent,
                           borderRadius: BorderRadius.circular(12),
                         ),
 
-                        child: const Icon(
-                          Icons.route_rounded,
-                          color: AppColors.primary,
-                        ),
+                        child: Transform.translate(
+  offset: const Offset(0, 5),
+  child: Image.asset(
+    'assets/icons/musafir_icon.png',
+    width: 58,
+    height: 58,
+    fit: BoxFit.contain,
+  ),
+),
                       ),
 
                       const SizedBox(width: 12),
@@ -67,29 +72,10 @@ class HomeScreen extends StatelessWidget {
                         ),
                       ),
 
-                      Container(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 12,
-                          vertical: 6,
-                        ),
-
-                        decoration: BoxDecoration(
-                          color: AppColors.lime,
-                          borderRadius: BorderRadius.circular(20),
-                        ),
-
-                        child: const Text(
-                          'Demo',
-                          style: TextStyle(
-                            color: AppColors.primary,
-                            fontWeight: FontWeight.bold,
-                          ),
-                        ),
-                      ),
                     ],
                   ),
 
-                  const SizedBox(height: 20),
+                  const SizedBox(height: 30),
 
                   // Location card
                   Container(

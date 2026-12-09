@@ -4,6 +4,8 @@ import '../constants/app_colors.dart';
 class AppTheme {
   AppTheme._();
 
+  
+
   static final ThemeData lightTheme = ThemeData(
     useMaterial3: true,
 
